@@ -220,19 +220,6 @@ Add your Power BI dashboard screenshot here.
 
 
 
-\## 🚀 Project Status
-
-
-
-Project development is in progress. More visualizations and business insights will be added as the dashboard evolves.
-
-
-
-\## 👨‍💻 Author
-
-
-
-\*\*Satyam Tiwari\*\*
 
 
 
